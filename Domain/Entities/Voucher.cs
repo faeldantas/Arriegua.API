@@ -15,7 +15,7 @@ namespace Domain.Entities
 
         public string? Description { get; private set; }
 
-        public decimal Value { get; private set; }
+        public decimal Amount { get; private set; }
 
         public decimal Discount { get; private set; }
 
@@ -31,13 +31,13 @@ namespace Domain.Entities
             Guid employeeId,
             string itemName,
             string? description,
-            decimal value,
+            decimal amount,
             decimal discount)
         {
             EmployeeId = employeeId;
             ItemName = itemName;
             Description = description;
-            Value = value;
+            Amount = amount;
             Discount = discount;
             IsCanceled = false;
         }

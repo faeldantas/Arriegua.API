@@ -2,9 +2,9 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace Application.DTOs.Transaction
+namespace Application.DTOs.Voucher
 {
-    public class EmployeeTransactionResponse
+    public class VoucherResponse
     {
         public Guid Id { get; set; }
 
@@ -14,7 +14,7 @@ namespace Application.DTOs.Transaction
 
         public string? Description { get; set; }
 
-        public decimal Value { get; set; }
+        public decimal Amount { get; set; }
 
         public decimal Discount { get; set; }
 
