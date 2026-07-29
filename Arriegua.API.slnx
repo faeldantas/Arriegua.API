@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Arriegua.API/API.csproj" />
+  <Project Path="Arriegua.Application/Application.csproj" />
+  <Project Path="Domain/Domain.csproj" />
+  <Project Path="Infrastructure/Infrastructure.csproj" />
+  <Project Path="Test/Test.csproj" />
+</Solution>

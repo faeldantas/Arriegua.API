@@ -1,0 +1,6 @@
+@Arriegua.API_HostAddress = http://localhost:5211
+
+GET {{Arriegua.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
